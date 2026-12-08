@@ -5,4 +5,5 @@
 # Names should be added to this file as:
 # Name <email address>
 
-Jab Bonstein
+Thomas Molander (handwriting and letterforms)
+Jab Bonstein (digitization, font production and maintenance)

@@ -1,6 +1,6 @@
 # Molander
 
-Molander is a casual handwritten typeface by Jab Bonstein. Every letter is traced from one sheet of real pen-on-paper handwriting (`sources/handwriting-sheet.png`), with the stroke weight evened out so it reads consistently at any size.
+Molander is a casual handwritten typeface based on the handwriting of Thomas Molander, digitized and produced by Jab Bonstein. Every letter is traced from one sheet of Thomas's real pen-on-paper handwriting (`sources/handwriting-sheet.png`), with the stroke weight evened out so it reads consistently at any size.
 
 ![Sample](documentation/image1.png)
 
