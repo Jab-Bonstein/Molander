@@ -477,7 +477,7 @@ zero
 );
 }
 );
-designer = "Jab Bonstein";
+designer = "Thomas Molander";
 designerURL = "https://github.com/Jab-Bonstein/molander";
 familyName = Molander;
 fontMaster = (
